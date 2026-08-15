@@ -1,0 +1,29 @@
+{
+  "BPSK": {
+    "C40n": 2.0,
+    "C42n": 2.0,
+    "amp_kurtosis": -3.0,
+    "amp_std": 0.0,
+    "papr_db": 0.0,
+    "phase_std": 1.5708,
+    "mean_power": 1.0
+  },
+  "QPSK": {
+    "C40n": 1.0,
+    "C42n": 1.0,
+    "amp_kurtosis": -3.0,
+    "amp_std": 0.0,
+    "papr_db": 0.0,
+    "phase_std": 1.7549,
+    "mean_power": 1.0
+  },
+  "16QAM": {
+    "C40n": 0.6794,
+    "C42n": 0.6799,
+    "amp_kurtosis": -0.9484,
+    "amp_std": 0.3206,
+    "papr_db": 2.5542,
+    "phase_std": 1.7853,
+    "mean_power": 0.9997
+  }
+}

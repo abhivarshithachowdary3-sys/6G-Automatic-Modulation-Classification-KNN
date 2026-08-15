@@ -1,0 +1,3332 @@
+{
+  "No Channel": {
+    "channel": "No Channel",
+    "n_train": 3360,
+    "n_test": 840,
+    "best_config": {
+      "k": 1,
+      "metric": "euclidean",
+      "weights": "distance",
+      "mean_cv_accuracy": 1.0,
+      "std_cv_accuracy": 0.0
+    },
+    "cv_results_full": [
+      {
+        "k": 1,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 2,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 3,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 4,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 5,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 6,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 7,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 8,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 9,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 10,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 11,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 12,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 13,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 14,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 15,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 16,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 17,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 18,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 19,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 20,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 21,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 22,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 23,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 24,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 25,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 1,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 2,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 3,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 4,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 5,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 6,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 7,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 8,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 9,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 10,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 11,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 12,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 13,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 14,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 15,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 16,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 17,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 18,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 19,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 20,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 21,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 22,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 23,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 24,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 25,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 1,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 2,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 3,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 4,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 5,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 6,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 7,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 8,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 9,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 10,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 11,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 12,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 13,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 14,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 15,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 16,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 17,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 18,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 19,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 20,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 21,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 22,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 23,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 24,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 25,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 1,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 2,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 3,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 4,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 5,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 6,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 7,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 8,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 9,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 10,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 11,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 12,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 13,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 14,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 15,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 16,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 17,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 18,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 19,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 20,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 21,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 22,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 23,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 24,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 25,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 1,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 2,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 3,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 4,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 5,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 6,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 7,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 8,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 9,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 10,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 11,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 12,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 13,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 14,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 15,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 16,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 17,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 18,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 19,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 20,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 21,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 22,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 23,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 24,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 25,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 1,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 2,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 3,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 4,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 5,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 6,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 7,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 8,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 9,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 10,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 11,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 12,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 13,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 14,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 15,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 16,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 17,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 18,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 19,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 20,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 21,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 22,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 23,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 24,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      },
+      {
+        "k": 25,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 1.0,
+        "std_cv_accuracy": 0.0
+      }
+    ],
+    "test_metrics": {
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "confusion_matrix": [
+        [
+          276,
+          0,
+          0
+        ],
+        [
+          0,
+          276,
+          0
+        ],
+        [
+          0,
+          0,
+          288
+        ]
+      ],
+      "class_labels": [
+        "BPSK",
+        "QPSK",
+        "16QAM"
+      ]
+    },
+    "accuracy_by_snr_db": {
+      "-10": 1.0,
+      "-5": 1.0,
+      "0": 1.0,
+      "5": 1.0,
+      "10": 1.0,
+      "15": 1.0,
+      "20": 1.0
+    },
+    "feature_names": [
+      "C40n",
+      "C42n",
+      "amp_kurtosis",
+      "amp_std",
+      "papr_db",
+      "phase_std",
+      "mean_power"
+    ]
+  },
+  "AWGN": {
+    "channel": "AWGN",
+    "n_train": 3360,
+    "n_test": 840,
+    "best_config": {
+      "k": 10,
+      "metric": "manhattan",
+      "weights": "distance",
+      "mean_cv_accuracy": 0.9729166666666667,
+      "std_cv_accuracy": 0.004648958140420611
+    },
+    "cv_results_full": [
+      {
+        "k": 10,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9729166666666667,
+        "std_cv_accuracy": 0.004648958140420611
+      },
+      {
+        "k": 12,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9729166666666667,
+        "std_cv_accuracy": 0.005273822960318241
+      },
+      {
+        "k": 14,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9729166666666667,
+        "std_cv_accuracy": 0.0028855237246525663
+      },
+      {
+        "k": 15,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9723214285714287,
+        "std_cv_accuracy": 0.0027600055046118066
+      },
+      {
+        "k": 16,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9723214285714284,
+        "std_cv_accuracy": 0.0020185505902158463
+      },
+      {
+        "k": 20,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9720238095238095,
+        "std_cv_accuracy": 0.0017354023496563332
+      },
+      {
+        "k": 12,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9720238095238095,
+        "std_cv_accuracy": 0.005189165408976974
+      },
+      {
+        "k": 16,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9720238095238095,
+        "std_cv_accuracy": 0.0017354023496563332
+      },
+      {
+        "k": 18,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9717261904761905,
+        "std_cv_accuracy": 0.0028234621965789
+      },
+      {
+        "k": 10,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9717261904761905,
+        "std_cv_accuracy": 0.005567942539842155
+      },
+      {
+        "k": 21,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9717261904761904,
+        "std_cv_accuracy": 0.0029761904761904656
+      },
+      {
+        "k": 8,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9714285714285715,
+        "std_cv_accuracy": 0.0039258648685335925
+      },
+      {
+        "k": 13,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9714285714285713,
+        "std_cv_accuracy": 0.0030351306628528373
+      },
+      {
+        "k": 22,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9714285714285713,
+        "std_cv_accuracy": 0.0021870444131992586
+      },
+      {
+        "k": 14,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9711309523809524,
+        "std_cv_accuracy": 0.003340765523905293
+      },
+      {
+        "k": 7,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9708333333333334,
+        "std_cv_accuracy": 0.006628290908130955
+      },
+      {
+        "k": 23,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9708333333333334,
+        "std_cv_accuracy": 0.002760005504611807
+      },
+      {
+        "k": 9,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9708333333333332,
+        "std_cv_accuracy": 0.004572110564207489
+      },
+      {
+        "k": 11,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9708333333333332,
+        "std_cv_accuracy": 0.0032054552423419554
+      },
+      {
+        "k": 17,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9708333333333332,
+        "std_cv_accuracy": 0.002227177015936862
+      },
+      {
+        "k": 18,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9705357142857143,
+        "std_cv_accuracy": 0.002380952380952372
+      },
+      {
+        "k": 20,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9705357142857143,
+        "std_cv_accuracy": 0.002560215853286487
+      },
+      {
+        "k": 6,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9702380952380952,
+        "std_cv_accuracy": 0.005724816685021213
+      },
+      {
+        "k": 19,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9702380952380952,
+        "std_cv_accuracy": 0.0031214549052682975
+      },
+      {
+        "k": 25,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9702380952380952,
+        "std_cv_accuracy": 0.0018823081310526
+      },
+      {
+        "k": 11,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9702380952380952,
+        "std_cv_accuracy": 0.00339337924136647
+      },
+      {
+        "k": 13,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9702380952380952,
+        "std_cv_accuracy": 0.0031214549052682975
+      },
+      {
+        "k": 19,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9699404761904763,
+        "std_cv_accuracy": 0.002560215853286487
+      },
+      {
+        "k": 24,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9699404761904761,
+        "std_cv_accuracy": 0.0019741814228305885
+      },
+      {
+        "k": 5,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9696428571428571,
+        "std_cv_accuracy": 0.0059225442684917645
+      },
+      {
+        "k": 5,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9696428571428571,
+        "std_cv_accuracy": 0.005536034296945895
+      },
+      {
+        "k": 7,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9696428571428571,
+        "std_cv_accuracy": 0.0062853309767686915
+      },
+      {
+        "k": 8,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9693452380952381,
+        "std_cv_accuracy": 0.0038345531924777023
+      },
+      {
+        "k": 15,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9693452380952381,
+        "std_cv_accuracy": 0.004166666666666652
+      },
+      {
+        "k": 4,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9690476190476192,
+        "std_cv_accuracy": 0.0040371011804316926
+      },
+      {
+        "k": 6,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9690476190476192,
+        "std_cv_accuracy": 0.0067474905052110675
+      },
+      {
+        "k": 9,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9690476190476189,
+        "std_cv_accuracy": 0.005982068822095747
+      },
+      {
+        "k": 22,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9690476190476189,
+        "std_cv_accuracy": 0.0031777018607235933
+      },
+      {
+        "k": 4,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.96875,
+        "std_cv_accuracy": 0.0037646162621052
+      },
+      {
+        "k": 17,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.96875,
+        "std_cv_accuracy": 0.0028234621965789
+      },
+      {
+        "k": 21,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.96875,
+        "std_cv_accuracy": 0.0028234621965789
+      },
+      {
+        "k": 23,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9681547619047619,
+        "std_cv_accuracy": 0.0020185505902158463
+      },
+      {
+        "k": 24,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9681547619047619,
+        "std_cv_accuracy": 0.002594582704488487
+      },
+      {
+        "k": 25,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9675595238095239,
+        "std_cv_accuracy": 0.0023809523809523725
+      },
+      {
+        "k": 3,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9672619047619049,
+        "std_cv_accuracy": 0.006242909810536594
+      },
+      {
+        "k": 3,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9669642857142857,
+        "std_cv_accuracy": 0.006614913919908569
+      },
+      {
+        "k": 1,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9556547619047618,
+        "std_cv_accuracy": 0.005273822960318274
+      },
+      {
+        "k": 2,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9556547619047618,
+        "std_cv_accuracy": 0.005273822960318274
+      },
+      {
+        "k": 1,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9556547619047618,
+        "std_cv_accuracy": 0.005273822960318274
+      },
+      {
+        "k": 2,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9556547619047618,
+        "std_cv_accuracy": 0.005273822960318274
+      },
+      {
+        "k": 4,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9544642857142858,
+        "std_cv_accuracy": 0.004271636932859352
+      },
+      {
+        "k": 4,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9541666666666668,
+        "std_cv_accuracy": 0.004037101180431737
+      },
+      {
+        "k": 8,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9532738095238095,
+        "std_cv_accuracy": 0.003834553192477752
+      },
+      {
+        "k": 9,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9532738095238095,
+        "std_cv_accuracy": 0.0035961446349984157
+      },
+      {
+        "k": 13,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9532738095238095,
+        "std_cv_accuracy": 0.006694774928096448
+      },
+      {
+        "k": 12,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9529761904761905,
+        "std_cv_accuracy": 0.0059968576427410665
+      },
+      {
+        "k": 6,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9526785714285714,
+        "std_cv_accuracy": 0.003811383474662445
+      },
+      {
+        "k": 6,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9526785714285714,
+        "std_cv_accuracy": 0.005599668964948471
+      },
+      {
+        "k": 8,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9526785714285714,
+        "std_cv_accuracy": 0.004835737145616666
+      },
+      {
+        "k": 3,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9523809523809523,
+        "std_cv_accuracy": 0.005801663300481557
+      },
+      {
+        "k": 7,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9523809523809523,
+        "std_cv_accuracy": 0.003393379241366519
+      },
+      {
+        "k": 10,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9523809523809523,
+        "std_cv_accuracy": 0.0036450740219988093
+      },
+      {
+        "k": 9,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9523809523809523,
+        "std_cv_accuracy": 0.003393379241366509
+      },
+      {
+        "k": 11,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9520833333333334,
+        "std_cv_accuracy": 0.005439186572171778
+      },
+      {
+        "k": 3,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9520833333333334,
+        "std_cv_accuracy": 0.006128351274397054
+      },
+      {
+        "k": 15,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9517857142857142,
+        "std_cv_accuracy": 0.004374088826398568
+      },
+      {
+        "k": 7,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9517857142857142,
+        "std_cv_accuracy": 0.002417868572808365
+      },
+      {
+        "k": 10,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9517857142857142,
+        "std_cv_accuracy": 0.004854019770922665
+      },
+      {
+        "k": 12,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9517857142857142,
+        "std_cv_accuracy": 0.007017753644375971
+      },
+      {
+        "k": 18,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9514880952380953,
+        "std_cv_accuracy": 0.006070261325705728
+      },
+      {
+        "k": 14,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9511904761904763,
+        "std_cv_accuracy": 0.006200198409523732
+      },
+      {
+        "k": 17,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9511904761904763,
+        "std_cv_accuracy": 0.005599668964948471
+      },
+      {
+        "k": 16,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9511904761904761,
+        "std_cv_accuracy": 0.006200198409523736
+      },
+      {
+        "k": 5,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9508928571428573,
+        "std_cv_accuracy": 0.005801663300481557
+      },
+      {
+        "k": 5,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9508928571428571,
+        "std_cv_accuracy": 0.006520506636966291
+      },
+      {
+        "k": 13,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9505952380952379,
+        "std_cv_accuracy": 0.0055200110092236635
+      },
+      {
+        "k": 14,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.95,
+        "std_cv_accuracy": 0.007907934675944318
+      },
+      {
+        "k": 11,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.949702380952381,
+        "std_cv_accuracy": 0.006200198409523737
+      },
+      {
+        "k": 19,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9491071428571429,
+        "std_cv_accuracy": 0.005982068822095787
+      },
+      {
+        "k": 20,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9491071428571429,
+        "std_cv_accuracy": 0.0043537913209309
+      },
+      {
+        "k": 22,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9482142857142858,
+        "std_cv_accuracy": 0.004926471832513958
+      },
+      {
+        "k": 15,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9473214285714284,
+        "std_cv_accuracy": 0.0033407655239052927
+      },
+      {
+        "k": 1,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9464285714285715,
+        "std_cv_accuracy": 0.006851705019774582
+      },
+      {
+        "k": 2,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9464285714285715,
+        "std_cv_accuracy": 0.006851705019774582
+      },
+      {
+        "k": 1,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9464285714285715,
+        "std_cv_accuracy": 0.006851705019774582
+      },
+      {
+        "k": 2,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9464285714285715,
+        "std_cv_accuracy": 0.006851705019774582
+      },
+      {
+        "k": 18,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9464285714285715,
+        "std_cv_accuracy": 0.007760955244288865
+      },
+      {
+        "k": 21,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9464285714285714,
+        "std_cv_accuracy": 0.005724816685021243
+      },
+      {
+        "k": 17,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9464285714285714,
+        "std_cv_accuracy": 0.006452227199011555
+      },
+      {
+        "k": 23,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9461309523809524,
+        "std_cv_accuracy": 0.006341451116863821
+      },
+      {
+        "k": 24,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9461309523809524,
+        "std_cv_accuracy": 0.005189165408976974
+      },
+      {
+        "k": 16,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9461309523809524,
+        "std_cv_accuracy": 0.006747490505211103
+      },
+      {
+        "k": 20,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9461309523809524,
+        "std_cv_accuracy": 0.005520011009223613
+      },
+      {
+        "k": 25,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9458333333333332,
+        "std_cv_accuracy": 0.0070805816984347136
+      },
+      {
+        "k": 19,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9458333333333332,
+        "std_cv_accuracy": 0.005693787639794322
+      },
+      {
+        "k": 22,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.94375,
+        "std_cv_accuracy": 0.0034451895544018404
+      },
+      {
+        "k": 21,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9416666666666667,
+        "std_cv_accuracy": 0.004926471832513926
+      },
+      {
+        "k": 23,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9413690476190476,
+        "std_cv_accuracy": 0.005120431706572974
+      },
+      {
+        "k": 24,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9410714285714284,
+        "std_cv_accuracy": 0.004474195350706207
+      },
+      {
+        "k": 25,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9398809523809524,
+        "std_cv_accuracy": 0.005536034296945895
+      },
+      {
+        "k": 9,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9372023809523811,
+        "std_cv_accuracy": 0.005439186572171726
+      },
+      {
+        "k": 10,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9363095238095237,
+        "std_cv_accuracy": 0.0039258648685335925
+      },
+      {
+        "k": 8,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9360119047619048,
+        "std_cv_accuracy": 0.0053239713749994805
+      },
+      {
+        "k": 9,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9357142857142857,
+        "std_cv_accuracy": 0.008280016513835463
+      },
+      {
+        "k": 8,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9351190476190476,
+        "std_cv_accuracy": 0.008707582641861795
+      },
+      {
+        "k": 7,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9348214285714287,
+        "std_cv_accuracy": 0.004926471832513926
+      },
+      {
+        "k": 11,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9345238095238095,
+        "std_cv_accuracy": 0.004513616335744954
+      },
+      {
+        "k": 12,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9345238095238095,
+        "std_cv_accuracy": 0.00489037997772468
+      },
+      {
+        "k": 14,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9342261904761905,
+        "std_cv_accuracy": 0.006341451116863821
+      },
+      {
+        "k": 10,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9342261904761905,
+        "std_cv_accuracy": 0.0059075694170473625
+      },
+      {
+        "k": 13,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9336309523809524,
+        "std_cv_accuracy": 0.004271636932859308
+      },
+      {
+        "k": 15,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9336309523809524,
+        "std_cv_accuracy": 0.005373651811091585
+      },
+      {
+        "k": 19,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9336309523809524,
+        "std_cv_accuracy": 0.008656571173957699
+      },
+      {
+        "k": 7,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9330357142857142,
+        "std_cv_accuracy": 0.007817812819383168
+      },
+      {
+        "k": 5,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9327380952380953,
+        "std_cv_accuracy": 0.0031777018607235933
+      },
+      {
+        "k": 18,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9327380952380953,
+        "std_cv_accuracy": 0.0076691063849554045
+      },
+      {
+        "k": 22,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9324404761904763,
+        "std_cv_accuracy": 0.007446426192379023
+      },
+      {
+        "k": 16,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9324404761904761,
+        "std_cv_accuracy": 0.0066947749280964
+      },
+      {
+        "k": 6,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9321428571428573,
+        "std_cv_accuracy": 0.0029160592175990112
+      },
+      {
+        "k": 17,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9321428571428572,
+        "std_cv_accuracy": 0.007446426192379023
+      },
+      {
+        "k": 23,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9321428571428572,
+        "std_cv_accuracy": 0.006628290908130954
+      },
+      {
+        "k": 24,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9321428571428572,
+        "std_cv_accuracy": 0.006424712245512746
+      },
+      {
+        "k": 5,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9321428571428572,
+        "std_cv_accuracy": 0.003064175637198501
+      },
+      {
+        "k": 11,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9321428571428572,
+        "std_cv_accuracy": 0.007386710503566002
+      },
+      {
+        "k": 20,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9318452380952381,
+        "std_cv_accuracy": 0.009288384841861416
+      },
+      {
+        "k": 21,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9318452380952381,
+        "std_cv_accuracy": 0.008898759754598836
+      },
+      {
+        "k": 13,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.931845238095238,
+        "std_cv_accuracy": 0.006271222471936175
+      },
+      {
+        "k": 4,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.93125,
+        "std_cv_accuracy": 0.005273822960318241
+      },
+      {
+        "k": 25,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.930952380952381,
+        "std_cv_accuracy": 0.00915390267811291
+      },
+      {
+        "k": 16,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.930952380952381,
+        "std_cv_accuracy": 0.008605257318333908
+      },
+      {
+        "k": 3,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.930654761904762,
+        "std_cv_accuracy": 0.0038345531924777023
+      },
+      {
+        "k": 12,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9297619047619048,
+        "std_cv_accuracy": 0.005439186572171762
+      },
+      {
+        "k": 3,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9294642857142857,
+        "std_cv_accuracy": 0.0037172607133323663
+      },
+      {
+        "k": 4,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9294642857142857,
+        "std_cv_accuracy": 0.006214468160065781
+      },
+      {
+        "k": 6,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9291666666666668,
+        "std_cv_accuracy": 0.007446426192379065
+      },
+      {
+        "k": 15,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9288690476190476,
+        "std_cv_accuracy": 0.007896725691322395
+      },
+      {
+        "k": 14,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9288690476190474,
+        "std_cv_accuracy": 0.008280016513835456
+      },
+      {
+        "k": 17,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9285714285714286,
+        "std_cv_accuracy": 0.006979785356880112
+      },
+      {
+        "k": 18,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9279761904761905,
+        "std_cv_accuracy": 0.009153902678112934
+      },
+      {
+        "k": 19,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.925,
+        "std_cv_accuracy": 0.008128869216516487
+      },
+      {
+        "k": 1,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9241071428571429,
+        "std_cv_accuracy": 0.0067867584827329885
+      },
+      {
+        "k": 2,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.9241071428571429,
+        "std_cv_accuracy": 0.0067867584827329885
+      },
+      {
+        "k": 1,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9241071428571429,
+        "std_cv_accuracy": 0.0067867584827329885
+      },
+      {
+        "k": 2,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9241071428571429,
+        "std_cv_accuracy": 0.0067867584827329885
+      },
+      {
+        "k": 20,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9232142857142858,
+        "std_cv_accuracy": 0.00762276694932484
+      },
+      {
+        "k": 23,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9232142857142858,
+        "std_cv_accuracy": 0.007446426192379073
+      },
+      {
+        "k": 22,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9226190476190474,
+        "std_cv_accuracy": 0.007105557372805575
+      },
+      {
+        "k": 24,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9214285714285714,
+        "std_cv_accuracy": 0.008646332765674988
+      },
+      {
+        "k": 21,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9208333333333334,
+        "std_cv_accuracy": 0.008997747891566073
+      },
+      {
+        "k": 25,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.9202380952380953,
+        "std_cv_accuracy": 0.010505572973049286
+      }
+    ],
+    "test_metrics": {
+      "accuracy": 0.9761904761904762,
+      "macro_precision": 0.9763571768776913,
+      "macro_recall": 0.976549919484702,
+      "macro_f1": 0.9763236423371144,
+      "confusion_matrix": [
+        [
+          274,
+          0,
+          2
+        ],
+        [
+          0,
+          272,
+          4
+        ],
+        [
+          2,
+          12,
+          274
+        ]
+      ],
+      "class_labels": [
+        "BPSK",
+        "QPSK",
+        "16QAM"
+      ]
+    },
+    "accuracy_by_snr_db": {
+      "-10": 0.9836065573770492,
+      "-5": 0.9745762711864406,
+      "0": 0.8803418803418803,
+      "5": 1.0,
+      "10": 0.9911504424778761,
+      "15": 1.0,
+      "20": 1.0
+    },
+    "feature_names": [
+      "C40n",
+      "C42n",
+      "amp_kurtosis",
+      "amp_std",
+      "papr_db",
+      "phase_std",
+      "mean_power"
+    ]
+  },
+  "Rayleigh": {
+    "channel": "Rayleigh",
+    "n_train": 3360,
+    "n_test": 840,
+    "best_config": {
+      "k": 13,
+      "metric": "manhattan",
+      "weights": "distance",
+      "mean_cv_accuracy": 0.7431547619047618,
+      "std_cv_accuracy": 0.01726703536233368
+    },
+    "cv_results_full": [
+      {
+        "k": 13,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7431547619047618,
+        "std_cv_accuracy": 0.01726703536233368
+      },
+      {
+        "k": 14,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7407738095238094,
+        "std_cv_accuracy": 0.015815869351888622
+      },
+      {
+        "k": 12,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7386904761904762,
+        "std_cv_accuracy": 0.01907085636142953
+      },
+      {
+        "k": 15,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7386904761904762,
+        "std_cv_accuracy": 0.018118132446695762
+      },
+      {
+        "k": 16,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7386904761904761,
+        "std_cv_accuracy": 0.01821564731916588
+      },
+      {
+        "k": 10,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7380952380952381,
+        "std_cv_accuracy": 0.015776617000831664
+      },
+      {
+        "k": 10,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7377976190476191,
+        "std_cv_accuracy": 0.01794127008702562
+      },
+      {
+        "k": 14,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7377976190476191,
+        "std_cv_accuracy": 0.01573163724571727
+      },
+      {
+        "k": 9,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7375,
+        "std_cv_accuracy": 0.02248156841431105
+      },
+      {
+        "k": 11,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7375,
+        "std_cv_accuracy": 0.018790112044838787
+      },
+      {
+        "k": 24,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.736904761904762,
+        "std_cv_accuracy": 0.02315698055229394
+      },
+      {
+        "k": 7,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7369047619047618,
+        "std_cv_accuracy": 0.017338704361463685
+      },
+      {
+        "k": 12,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7369047619047618,
+        "std_cv_accuracy": 0.019320038532282695
+      },
+      {
+        "k": 13,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7369047619047618,
+        "std_cv_accuracy": 0.020018061572381243
+      },
+      {
+        "k": 4,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.736607142857143,
+        "std_cv_accuracy": 0.01861011690578983
+      },
+      {
+        "k": 4,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7366071428571429,
+        "std_cv_accuracy": 0.018514679779756873
+      },
+      {
+        "k": 12,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7366071428571429,
+        "std_cv_accuracy": 0.017019021970828312
+      },
+      {
+        "k": 11,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7366071428571429,
+        "std_cv_accuracy": 0.01820105339454838
+      },
+      {
+        "k": 9,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7363095238095239,
+        "std_cv_accuracy": 0.017541859557489718
+      },
+      {
+        "k": 16,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7360119047619048,
+        "std_cv_accuracy": 0.018336811667558784
+      },
+      {
+        "k": 14,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7360119047619048,
+        "std_cv_accuracy": 0.012220514980742746
+      },
+      {
+        "k": 15,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7360119047619047,
+        "std_cv_accuracy": 0.0200224859423264
+      },
+      {
+        "k": 3,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7357142857142858,
+        "std_cv_accuracy": 0.01570909907190076
+      },
+      {
+        "k": 19,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7357142857142858,
+        "std_cv_accuracy": 0.019507106676397528
+      },
+      {
+        "k": 25,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7357142857142858,
+        "std_cv_accuracy": 0.020867319217807274
+      },
+      {
+        "k": 8,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7357142857142857,
+        "std_cv_accuracy": 0.013946874421261886
+      },
+      {
+        "k": 8,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7354166666666667,
+        "std_cv_accuracy": 0.024531465517851066
+      },
+      {
+        "k": 17,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7351190476190477,
+        "std_cv_accuracy": 0.018370594478584464
+      },
+      {
+        "k": 22,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7351190476190477,
+        "std_cv_accuracy": 0.020119575929947082
+      },
+      {
+        "k": 3,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7351190476190476,
+        "std_cv_accuracy": 0.017174450055063687
+      },
+      {
+        "k": 10,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7351190476190476,
+        "std_cv_accuracy": 0.019809001538444906
+      },
+      {
+        "k": 21,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7348214285714286,
+        "std_cv_accuracy": 0.021756746288686953
+      },
+      {
+        "k": 23,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7348214285714285,
+        "std_cv_accuracy": 0.020905487296233274
+      },
+      {
+        "k": 20,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7345238095238095,
+        "std_cv_accuracy": 0.023558949318051515
+      },
+      {
+        "k": 19,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7342261904761905,
+        "std_cv_accuracy": 0.015737266745717
+      },
+      {
+        "k": 18,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7342261904761905,
+        "std_cv_accuracy": 0.019163523847625274
+      },
+      {
+        "k": 17,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7339285714285715,
+        "std_cv_accuracy": 0.019951578288207594
+      },
+      {
+        "k": 8,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7339285714285715,
+        "std_cv_accuracy": 0.02153166339010229
+      },
+      {
+        "k": 8,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7339285714285714,
+        "std_cv_accuracy": 0.007493856138103697
+      },
+      {
+        "k": 6,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7336309523809523,
+        "std_cv_accuracy": 0.01917276596238859
+      },
+      {
+        "k": 5,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7330357142857143,
+        "std_cv_accuracy": 0.022755696254303903
+      },
+      {
+        "k": 8,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7330357142857142,
+        "std_cv_accuracy": 0.01814256030253356
+      },
+      {
+        "k": 12,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7327380952380953,
+        "std_cv_accuracy": 0.015481912861476129
+      },
+      {
+        "k": 10,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7327380952380953,
+        "std_cv_accuracy": 0.01920968995607727
+      },
+      {
+        "k": 20,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7324404761904761,
+        "std_cv_accuracy": 0.012605844395563916
+      },
+      {
+        "k": 21,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7321428571428571,
+        "std_cv_accuracy": 0.014085904245475272
+      },
+      {
+        "k": 6,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7321428571428571,
+        "std_cv_accuracy": 0.017251638983558876
+      },
+      {
+        "k": 7,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7321428571428571,
+        "std_cv_accuracy": 0.019080143362886447
+      },
+      {
+        "k": 13,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.731845238095238,
+        "std_cv_accuracy": 0.015618621146907052
+      },
+      {
+        "k": 4,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7315476190476191,
+        "std_cv_accuracy": 0.017008609597892344
+      },
+      {
+        "k": 11,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.73125,
+        "std_cv_accuracy": 0.01372278795642679
+      },
+      {
+        "k": 3,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.730952380952381,
+        "std_cv_accuracy": 0.01507022488234785
+      },
+      {
+        "k": 10,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7309523809523809,
+        "std_cv_accuracy": 0.008117965295824916
+      },
+      {
+        "k": 18,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7309523809523809,
+        "std_cv_accuracy": 0.0193200385322827
+      },
+      {
+        "k": 6,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7309523809523809,
+        "std_cv_accuracy": 0.013553925638971068
+      },
+      {
+        "k": 9,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7309523809523808,
+        "std_cv_accuracy": 0.01997376397090777
+      },
+      {
+        "k": 9,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7306547619047619,
+        "std_cv_accuracy": 0.011830123163304646
+      },
+      {
+        "k": 17,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7306547619047619,
+        "std_cv_accuracy": 0.016966896206832394
+      },
+      {
+        "k": 7,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7303571428571429,
+        "std_cv_accuracy": 0.015099584397578386
+      },
+      {
+        "k": 9,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7303571428571429,
+        "std_cv_accuracy": 0.021220885083304636
+      },
+      {
+        "k": 20,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7303571428571428,
+        "std_cv_accuracy": 0.016393380183238573
+      },
+      {
+        "k": 22,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7303571428571428,
+        "std_cv_accuracy": 0.013356431947807664
+      },
+      {
+        "k": 21,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7300595238095238,
+        "std_cv_accuracy": 0.01736932912073197
+      },
+      {
+        "k": 1,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7300595238095238,
+        "std_cv_accuracy": 0.02338914607665298
+      },
+      {
+        "k": 2,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7300595238095238,
+        "std_cv_accuracy": 0.02338914607665298
+      },
+      {
+        "k": 1,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7300595238095238,
+        "std_cv_accuracy": 0.02338914607665298
+      },
+      {
+        "k": 2,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7300595238095238,
+        "std_cv_accuracy": 0.02338914607665298
+      },
+      {
+        "k": 12,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7300595238095238,
+        "std_cv_accuracy": 0.021057467799177058
+      },
+      {
+        "k": 6,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7297619047619048,
+        "std_cv_accuracy": 0.012577706314949672
+      },
+      {
+        "k": 3,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7297619047619047,
+        "std_cv_accuracy": 0.01604384758564712
+      },
+      {
+        "k": 10,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7297619047619047,
+        "std_cv_accuracy": 0.02039504964168071
+      },
+      {
+        "k": 11,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7297619047619047,
+        "std_cv_accuracy": 0.018385053823191083
+      },
+      {
+        "k": 13,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7294642857142858,
+        "std_cv_accuracy": 0.01524553389864963
+      },
+      {
+        "k": 1,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7294642857142857,
+        "std_cv_accuracy": 0.023742465089498968
+      },
+      {
+        "k": 2,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7294642857142857,
+        "std_cv_accuracy": 0.023742465089498968
+      },
+      {
+        "k": 1,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7294642857142857,
+        "std_cv_accuracy": 0.023742465089498968
+      },
+      {
+        "k": 2,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7294642857142857,
+        "std_cv_accuracy": 0.023742465089498968
+      },
+      {
+        "k": 19,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7291666666666667,
+        "std_cv_accuracy": 0.015378584146147381
+      },
+      {
+        "k": 16,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7291666666666666,
+        "std_cv_accuracy": 0.018940360210353925
+      },
+      {
+        "k": 18,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7291666666666666,
+        "std_cv_accuracy": 0.016109962622290884
+      },
+      {
+        "k": 12,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7288690476190476,
+        "std_cv_accuracy": 0.012849424491025545
+      },
+      {
+        "k": 23,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7288690476190476,
+        "std_cv_accuracy": 0.01387683717485091
+      },
+      {
+        "k": 4,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7288690476190476,
+        "std_cv_accuracy": 0.0165814146156954
+      },
+      {
+        "k": 14,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7288690476190476,
+        "std_cv_accuracy": 0.01738971566427563
+      },
+      {
+        "k": 7,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7282738095238095,
+        "std_cv_accuracy": 0.018288442256830007
+      },
+      {
+        "k": 7,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7279761904761906,
+        "std_cv_accuracy": 0.020040173654205247
+      },
+      {
+        "k": 22,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7279761904761904,
+        "std_cv_accuracy": 0.017592281793013847
+      },
+      {
+        "k": 6,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7276785714285714,
+        "std_cv_accuracy": 0.015832661997940957
+      },
+      {
+        "k": 8,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7276785714285714,
+        "std_cv_accuracy": 0.015748519708717826
+      },
+      {
+        "k": 17,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7276785714285714,
+        "std_cv_accuracy": 0.018633899812498224
+      },
+      {
+        "k": 18,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7273809523809525,
+        "std_cv_accuracy": 0.018548138632003417
+      },
+      {
+        "k": 7,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7273809523809525,
+        "std_cv_accuracy": 0.013812858792705112
+      },
+      {
+        "k": 14,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7273809523809524,
+        "std_cv_accuracy": 0.013748582693394166
+      },
+      {
+        "k": 16,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7273809523809524,
+        "std_cv_accuracy": 0.017592281793013847
+      },
+      {
+        "k": 5,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7270833333333334,
+        "std_cv_accuracy": 0.014384578539993552
+      },
+      {
+        "k": 5,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7270833333333334,
+        "std_cv_accuracy": 0.017215660552356623
+      },
+      {
+        "k": 5,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7270833333333333,
+        "std_cv_accuracy": 0.02514132390707485
+      },
+      {
+        "k": 11,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7270833333333333,
+        "std_cv_accuracy": 0.02080355013964439
+      },
+      {
+        "k": 4,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7264880952380952,
+        "std_cv_accuracy": 0.014653016220346649
+      },
+      {
+        "k": 25,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7264880952380952,
+        "std_cv_accuracy": 0.014378419439501371
+      },
+      {
+        "k": 13,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7261904761904763,
+        "std_cv_accuracy": 0.019987063559977165
+      },
+      {
+        "k": 6,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7261904761904762,
+        "std_cv_accuracy": 0.013343161768726144
+      },
+      {
+        "k": 1,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7261904761904762,
+        "std_cv_accuracy": 0.021768956604654457
+      },
+      {
+        "k": 2,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7261904761904762,
+        "std_cv_accuracy": 0.021768956604654457
+      },
+      {
+        "k": 1,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7261904761904762,
+        "std_cv_accuracy": 0.021768956604654457
+      },
+      {
+        "k": 2,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7261904761904762,
+        "std_cv_accuracy": 0.021768956604654457
+      },
+      {
+        "k": 16,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7255952380952381,
+        "std_cv_accuracy": 0.015988542879242007
+      },
+      {
+        "k": 9,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.725595238095238,
+        "std_cv_accuracy": 0.009579450559185174
+      },
+      {
+        "k": 11,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.725297619047619,
+        "std_cv_accuracy": 0.012682902233727691
+      },
+      {
+        "k": 24,
+        "metric": "manhattan",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.725297619047619,
+        "std_cv_accuracy": 0.011815138834094765
+      },
+      {
+        "k": 15,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.725297619047619,
+        "std_cv_accuracy": 0.015849436852017073
+      },
+      {
+        "k": 4,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.724702380952381,
+        "std_cv_accuracy": 0.012235002851841944
+      },
+      {
+        "k": 18,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.724702380952381,
+        "std_cv_accuracy": 0.015233909395321092
+      },
+      {
+        "k": 25,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.724702380952381,
+        "std_cv_accuracy": 0.021399616681247093
+      },
+      {
+        "k": 15,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7241071428571428,
+        "std_cv_accuracy": 0.017471023954094264
+      },
+      {
+        "k": 3,
+        "metric": "cosine",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7238095238095237,
+        "std_cv_accuracy": 0.011852564137940426
+      },
+      {
+        "k": 23,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7235119047619047,
+        "std_cv_accuracy": 0.016977334163037698
+      },
+      {
+        "k": 15,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7235119047619047,
+        "std_cv_accuracy": 0.018113242922265384
+      },
+      {
+        "k": 25,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7232142857142858,
+        "std_cv_accuracy": 0.01753175770836086
+      },
+      {
+        "k": 20,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7232142857142858,
+        "std_cv_accuracy": 0.015378584146147381
+      },
+      {
+        "k": 23,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7232142857142858,
+        "std_cv_accuracy": 0.0176826794970392
+      },
+      {
+        "k": 24,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7232142857142857,
+        "std_cv_accuracy": 0.019875961734599996
+      },
+      {
+        "k": 14,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7229166666666667,
+        "std_cv_accuracy": 0.013389549856192827
+      },
+      {
+        "k": 17,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7229166666666667,
+        "std_cv_accuracy": 0.011732382943111321
+      },
+      {
+        "k": 19,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7229166666666667,
+        "std_cv_accuracy": 0.01754185955748974
+      },
+      {
+        "k": 24,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7229166666666667,
+        "std_cv_accuracy": 0.02019428030200875
+      },
+      {
+        "k": 19,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7223214285714287,
+        "std_cv_accuracy": 0.013787184311786263
+      },
+      {
+        "k": 3,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7220238095238095,
+        "std_cv_accuracy": 0.011270295374262815
+      },
+      {
+        "k": 5,
+        "metric": "euclidean",
+        "weights": "distance",
+        "mean_cv_accuracy": 0.7214285714285714,
+        "std_cv_accuracy": 0.014285714285714263
+      },
+      {
+        "k": 20,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7214285714285714,
+        "std_cv_accuracy": 0.009888837932045333
+      },
+      {
+        "k": 22,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7214285714285714,
+        "std_cv_accuracy": 0.011111996846782424
+      },
+      {
+        "k": 18,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7211309523809524,
+        "std_cv_accuracy": 0.015709099071900753
+      },
+      {
+        "k": 23,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7211309523809524,
+        "std_cv_accuracy": 0.014229801295097516
+      },
+      {
+        "k": 13,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7205357142857144,
+        "std_cv_accuracy": 0.01394052193884565
+      },
+      {
+        "k": 16,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7202380952380952,
+        "std_cv_accuracy": 0.011830123163304632
+      },
+      {
+        "k": 22,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7199404761904762,
+        "std_cv_accuracy": 0.015759764636754447
+      },
+      {
+        "k": 21,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7196428571428571,
+        "std_cv_accuracy": 0.009671474291233294
+      },
+      {
+        "k": 25,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7196428571428571,
+        "std_cv_accuracy": 0.014198643383186374
+      },
+      {
+        "k": 19,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7193452380952381,
+        "std_cv_accuracy": 0.013690476190476183
+      },
+      {
+        "k": 24,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7193452380952381,
+        "std_cv_accuracy": 0.012364629808238681
+      },
+      {
+        "k": 17,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.719047619047619,
+        "std_cv_accuracy": 0.017055415216540935
+      },
+      {
+        "k": 20,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7190476190476189,
+        "std_cv_accuracy": 0.01550478128289418
+      },
+      {
+        "k": 5,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.71875,
+        "std_cv_accuracy": 0.012162390917680111
+      },
+      {
+        "k": 21,
+        "metric": "cosine",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.718452380952381,
+        "std_cv_accuracy": 0.01883249049947187
+      },
+      {
+        "k": 22,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7181547619047619,
+        "std_cv_accuracy": 0.013527759734956582
+      },
+      {
+        "k": 24,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7172619047619049,
+        "std_cv_accuracy": 0.012414674770603719
+      },
+      {
+        "k": 15,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7169642857142857,
+        "std_cv_accuracy": 0.014223575173033961
+      },
+      {
+        "k": 21,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7157738095238095,
+        "std_cv_accuracy": 0.013243211584099393
+      },
+      {
+        "k": 23,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.712202380952381,
+        "std_cv_accuracy": 0.016344678830649995
+      },
+      {
+        "k": 25,
+        "metric": "euclidean",
+        "weights": "uniform",
+        "mean_cv_accuracy": 0.7089285714285714,
+        "std_cv_accuracy": 0.018931004635463412
+      }
+    ],
+    "test_metrics": {
+      "accuracy": 0.7071428571428572,
+      "macro_precision": 0.7072626515878365,
+      "macro_recall": 0.7071759259259259,
+      "macro_f1": 0.7055066363083592,
+      "confusion_matrix": [
+        [
+          233,
+          18,
+          25
+        ],
+        [
+          29,
+          158,
+          89
+        ],
+        [
+          23,
+          62,
+          203
+        ]
+      ],
+      "class_labels": [
+        "BPSK",
+        "QPSK",
+        "16QAM"
+      ]
+    },
+    "accuracy_by_snr_db": {
+      "-10": 0.5737704918032787,
+      "-5": 0.3983050847457627,
+      "0": 0.5897435897435898,
+      "5": 0.627906976744186,
+      "10": 0.8849557522123894,
+      "15": 0.9196428571428571,
+      "20": 0.9612403100775194
+    },
+    "feature_names": [
+      "C40n",
+      "C42n",
+      "amp_kurtosis",
+      "amp_std",
+      "papr_db",
+      "phase_std",
+      "mean_power"
+    ]
+  }
+}
